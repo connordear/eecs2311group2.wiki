@@ -51,5 +51,5 @@ None of the interaction, except for the file chooser, were readable by NVDA.
 **Figure 2**. "Scenario Editor title, cell, number inputter". 1-4 are unable to read by NVDA.
 
 
-![Image of Scenario Editor](https://i.imgur.com/undefined.png)
-**Figure 3**. Scenario Editor. The 1 is unreachable by traversal with tab button, 2 and 3 is unreadable by NVDA.
+![Image of Scenario Editor](https://i.imgur.com/w7Yp1wr.png)
+**Figure 3**. Scenario Editor. The 1 is unreachable by traversal with tab button, 2 and 3 are unreadable by NVDA.
